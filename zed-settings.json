@@ -1,0 +1,97 @@
+{
+  "context_servers": {
+    "Context7": {
+      "env": {},
+      "source": "custom",
+      "enabled": true,
+      "command": "node",
+      "args": [
+        "C:\\Users\\frontend\\AppData\\Roaming\\npm\\node_modules\\@upstash\\context7-mcp\\dist\\index.js"
+      ]
+    }
+  },
+  "agent": {
+    "commit_message_model": {
+      "provider": "copilot_chat",
+      "model": "claude-sonnet-4"
+    },
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "claude-sonnet-4"
+    }
+  },
+  "edit_predictions": {
+    "copilot": {
+      "proxy": "https://127.0.0.1:12334"
+    }
+  },
+  "features": {
+    "edit_prediction_provider": "copilot"
+  },
+  "inlay_hints": {
+    "enabled": true,
+    "show_value_hints": true,
+    "show_type_hints": false,
+    "show_parameter_hints": true,
+    "show_other_hints": true,
+    "show_background": false,
+    "edit_debounce_ms": 700,
+    "scroll_debounce_ms": 50,
+    "toggle_on_modifiers_press": {
+      "control": false,
+      "alt": false,
+      "shift": false,
+      "platform": false,
+      "function": false
+    }
+  },
+  "format_on_save": "off",
+  "buffer_font_family": "CodeNewRoman Nerd Font Mono",
+  "ui_font_family": ".SystemUIFont",
+  "proxy": "http://127.0.0.1:12334",
+  "minimap": {
+    "show": "auto"
+  },
+  "base_keymap": "VSCode",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Catppuccin Latte"
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark Pro"
+  },
+  "languages": {
+    "JavaScript": {
+      "formatter": {
+        "external": {
+          "command": "prettier",
+          "arguments": ["--stdin-filepath", "{buffer_path}"]
+        }
+      },
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true
+      }
+    },
+    "TypeScript": {
+      "formatter": {
+        "external": {
+          "command": "C:\\Users\\frontend\\AppData\\Roaming\\npm\\prettier.cmd",
+          "arguments": ["--stdin-filepath", "{buffer_path}"]
+        }
+      },
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true
+      }
+    },
+    "JSON": {}
+  }
+}
